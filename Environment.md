@@ -1,5 +1,11 @@
 # Setting up the environment:
 
+#### Info about folders:
+**@ppcamp:** Caso não tenha todas essas pastas (geralmente vazias), use o comando abaixo
+> ```bash
+> mkdir xml_files .temp_files logs
+> ```
+
 #### Info about needed _libs_:
 * pyqt5       → Interface
 * selenium    → Web browser automatization
@@ -22,9 +28,3 @@
 sudo apt autoremove swig libpulse-dev
 sudo pip uninstall bs4 html5lib textract
 ```
-
-@ppcamp 
-> Caso não tenha todas essas pastas (geralmente vazias):
-> ```bash
-> mkdir xml_files .temp_files logs
-> ```
