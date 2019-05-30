@@ -22,3 +22,9 @@
 sudo apt autoremove swig libpulse-dev
 sudo pip uninstall bs4 html5lib textract
 ```
+
+@ppcamp 
+> Caso não tenha todas essas pastas (geralmente vazias):
+> ```bash
+> mkdir xml_files .temp_files logs
+> ```
